@@ -196,12 +196,6 @@ These findings provide a basic overview of the device’s configuration and indi
 ### 8.5 Storage Information
 ![Storage Information](./evidence/05-storage-information.PNG)
 
-* Windows version information.
-* Device specifications.
-* Task Manager processes and resource utilisation.
-* System Information summary.
-* Available storage information.
-
 9. Skills Demonstrated
 
 * Windows 11 navigation.
