@@ -179,18 +179,22 @@ The practical assessment identified the following:
 
 These findings provide a basic overview of the device’s configuration and indicate areas that may require further troubleshooting.
 
-8. Evidence
+## 8. Evidence
 
-8.1 Windows Version
+### 8.1 Windows Version
+![Windows Version](./evidence/01-windows-version.jpg)
 
-8.2 Device Specifications
+### 8.2 Device Specifications
+![Device Specifications](./evidence/02-device-specifications.jpg)
 
-8.3 System Information Summary
+### 8.3 System Information Summary
+![System Information Summary](./evidence/03-system-summary.PNG)
 
-8.4 Hardware Performance
+### 8.4 Hardware Performance
+![Hardware Performance](./evidence/04-hardware-performance.PNG)
 
-8.5 Storage Information
-
+### 8.5 Storage Information
+![Storage Information](./evidence/05-storage-information.PNG)
 
 * Windows version information.
 * Device specifications.
