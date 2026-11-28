@@ -163,7 +163,7 @@ Logical Processors	8
 Installed RAM	8 GB
 System Type	64-bit
 Graphics	Intel UHD Graphics 620
-Total Storage	Approximately 477 GB
+Combined Displayed Drive Capacity	Approximately 474 GB
 C: Drive Free Space	5.15 GB
 D: Drive Free Space	248 GB
 
@@ -179,21 +179,32 @@ The practical assessment identified the following:
 
 These findings provide a basic overview of the device’s configuration and indicate areas that may require further troubleshooting.
 
+8. Evidence
+
+The following screenshots provide supporting evidence of the system information and assessment procedures.
+
 ## 8. Evidence
 
+The following screenshots provide supporting evidence of the system information and assessment procedures.
+
 ### 8.1 Windows Version
+
 ![Windows Version](./evidence/01-windows-version.jpg)
 
 ### 8.2 Device Specifications
+
 ![Device Specifications](./evidence/02-device-specifications.jpg)
 
 ### 8.3 System Information Summary
+
 ![System Information Summary](./evidence/03-system-summary.PNG)
 
 ### 8.4 Hardware Performance
+
 ![Hardware Performance](./evidence/04-hardware-performance.PNG)
 
 ### 8.5 Storage Information
+
 ![Storage Information](./evidence/05-storage-information.PNG)
 
 9. Skills Demonstrated
@@ -233,3 +244,7 @@ Completed – Initial System Information & Hardware Inventory Assessment.
 * Application troubleshooting.
 * Windows performance investigation.
 * IT Help Desk ticket documentation.
+
+⸻
+
+Continuously learning. Practising. Documenting.
