@@ -181,7 +181,16 @@ These findings provide a basic overview of the device’s configuration and indi
 
 8. Evidence
 
-Screenshots collected during the assessment are provided in the project evidence folder.
+8.1 Windows Version
+
+8.2 Device Specifications
+
+8.3 System Information Summary
+
+8.4 Hardware Performance
+
+8.5 Storage Information
+
 
 * Windows version information.
 * Device specifications.
